@@ -1,4 +1,4 @@
-# Credit card default: Azure ML pipeline
+# Data Science Exercise - Credit card default: Azure ML pipeline
 
 Binary classifier for `default payment next month` (UCI, 30k clients, 22% defaults), built as an Azure ML SDK v2
 pipeline on a cluster that scales to zero (`cpu-cluster`, Standard_DS3_v2). Each step runs one script from `src/`.
