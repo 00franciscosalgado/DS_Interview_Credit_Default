@@ -1,0 +1,12 @@
+{
+  "thresholds": {
+    "f1": 0.565,
+    "cost": 0.43,
+    "recall": 0.35
+  },
+  "operating": "recall",
+  "operating_threshold": 0.35,
+  "cost_fn": 5.0,
+  "cost_fp": 1.0,
+  "target_recall": 0.8
+}

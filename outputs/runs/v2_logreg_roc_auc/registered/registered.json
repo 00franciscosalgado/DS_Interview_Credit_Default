@@ -1,0 +1,7 @@
+{
+  "name": "credit-default",
+  "version": "5",
+  "run_id": "66048e85d1af4787a2ce36312dc8f16c",
+  "feature_version": "v2",
+  "model": "logreg"
+}

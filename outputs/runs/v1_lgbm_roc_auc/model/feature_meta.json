@@ -1,0 +1,63 @@
+{
+  "feature_version": "v1",
+  "protected_dropped": false,
+  "target": "default",
+  "features": [
+    "LIMIT_BAL",
+    "SEX",
+    "EDUCATION",
+    "MARRIAGE",
+    "AGE",
+    "PAY_0",
+    "PAY_2",
+    "PAY_3",
+    "PAY_4",
+    "PAY_5",
+    "PAY_6",
+    "BILL_AMT1",
+    "BILL_AMT2",
+    "BILL_AMT3",
+    "BILL_AMT4",
+    "BILL_AMT5",
+    "BILL_AMT6",
+    "PAY_AMT1",
+    "PAY_AMT2",
+    "PAY_AMT3",
+    "PAY_AMT4",
+    "PAY_AMT5",
+    "PAY_AMT6"
+  ],
+  "categories": {
+    "SEX": [
+      1,
+      2
+    ],
+    "EDUCATION": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "MARRIAGE": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "n_train": 23972,
+  "n_test": 5993,
+  "train_default_rate": 0.22125813449023862,
+  "test_default_rate": 0.22125813449023862,
+  "random_state": 42,
+  "test_size": 0.2,
+  "clean_rows_in": 30000,
+  "clean_rows_out": 29965,
+  "clean_duplicates_dropped": 35,
+  "clean_n_missing": 0,
+  "clean_default_rate": 0.22125813449023862,
+  "model": "lgbm"
+}

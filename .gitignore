@@ -1,0 +1,30 @@
+# --- Environments / tooling
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.vscode/
+
+# --- Secrets / Azure config (holds subscription id + resource group)
+config.json
+.env
+.azureml/
+
+# --- MLflow local tracking store (regenerable; has local paths)
+mlruns/
+mlartifacts/
+
+# --- Regenerable pipeline intermediates
+outputs/**/train/
+outputs/**/test/
+outputs/**/evaluation/test_predictions.csv
+outputs/**/train_report/oof_predictions.csv
+outputs/runs_smoke/
+
+# --- Logs with absolute local paths
+outputs/**/log_*.txt
+*.log
+
+# --- Kept on the private working branch only (not part of the public version)
+data/raw/*.xls
+outputs/presentation/

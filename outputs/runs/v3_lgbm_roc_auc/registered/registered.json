@@ -1,0 +1,7 @@
+{
+  "name": "credit-default",
+  "version": "4",
+  "run_id": "d69f0821d5794e35b8e4e26cc30c9bdd",
+  "feature_version": "v3",
+  "model": "lgbm"
+}
